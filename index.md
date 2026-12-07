@@ -153,5 +153,6 @@ The syllabus for the course is available <a href="CENG7880_Fall2026_Syllabus.pdf
 | Week 8 (16 Nov)  | Explainability: Feature Attribution Methods [LIME].   | <a href="./slides/CENG7880_week8.pdf">slides</a> |
 | Week 9 (23 Nov)  | Explainability: Feature Attribution Methods [SHAP, gradient-based saliency, counterfactuals]. Evaluating Feature Attribution Methods.    | <a href="./slides/CENG7880_week9.pdf">slides</a> |
 | Week 10 (30 Nov)  | Explainability: Concept Bottleneck Models (by <a href="https://user.ceng.metu.edu.tr/~emre/">Dr. Emre Akbas</a>). Representation-level Methods. Influence Functions. Data Models.  | <a href="./slides/CENG7880_week10_CBMs.pdf">CBMs</a>, <a href="./slides/CENG7880_week10.pdf">slides</a> |
+| Week 11 (7 Dec)  | Explainability: in LLMs. Fairness: Notions and Definitions. | <a href="./slides/CENG7880_week11.pdf">slides</a> |
 
 
